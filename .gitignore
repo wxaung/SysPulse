@@ -1,0 +1,20 @@
+# 打包产物
+SysPulse.exe
+build/
+dist/
+*.spec
+
+# 开发环境与缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 截图草图与日志
+.shots/
+*.log
+
+# 工具/编辑器本地数据
+.workbuddy/
+.vscode/
+.idea/

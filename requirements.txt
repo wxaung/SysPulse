@@ -1,0 +1,8 @@
+# 运行依赖（SysPulse.exe 已内置全部依赖，直接运行 exe 无需安装任何包）
+psutil>=5.9
+
+# 以下仅源码方式运行 / 重新打包时需要：
+#   pywebview   独立桌面窗口（基于系统 WebView2 运行时）
+#   pyinstaller 打包为单文件 exe
+#   pillow      仅重新生成 assets/app.ico 图标时使用
+pywebview>=6.0
