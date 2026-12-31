@@ -10,6 +10,8 @@
 
 **直接运行（推荐）**
 
+从 GitHub Releases 下载：[SysPulse.exe v1.2.0](https://github.com/wxaung/SysPulse/releases/download/v1.2.0/SysPulse.exe)（约 12 MB，单文件免安装）。
+
 双击 `SysPulse.exe`。无需安装 Python 或任何运行库，约 2~4 秒后弹出监控窗口；关闭窗口即退出程序。
 
 - 单文件、免安装：`SysPulse.exe` 可以单独复制到任意文件夹（不必带 `static/` 等源码文件），右键「发送到 → 桌面快捷方式」即可当普通软件使用。
